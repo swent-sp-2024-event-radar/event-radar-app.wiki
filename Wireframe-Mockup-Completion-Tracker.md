@@ -11,7 +11,8 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [x] 5. View Map of Browse Events
 - [x] 6. View Map of Upcoming Events
 - [ ] 7. View QR Code
-- [ ] 8. Scan A QR Code
+- [ ] 8.1 Scan A QR Code (as host)
+- [ ] 8.2 Scan A QR Code (to add friend)
 - [x] 9. View More Information About an Event
 - [ ] 10. Buy Ticket/Sign Up For Event
 - [ ] 11. View Messages List
@@ -21,6 +22,7 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [ ] 15. View Friends List
 - [ ] 16. View Friend's Profile
 - [ ] 17. Edit Personal Profile
+
 
 ### Epic 2: Event Host
 - [ ] 18. View Events You Are Hosting
