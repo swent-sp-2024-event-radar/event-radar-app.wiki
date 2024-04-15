@@ -1,7 +1,7 @@
 ## Task Description
 Create Figma wireframes and mockups with transitions for each user flow to get a feel of the overall app. The wireframes should be completed in the order below. Once each wireframer/mockup is completed, devs can begin coding that user flow.
 
-## Tracker
+## Tracker...............................................Finished by: ..... Implemented by:
 - [x] 1. Login......................................................................Sprint 1.........................Sprint 3
 - [x] 2. Sign up..................................................................Sprint 1.........................Sprint 3
 
