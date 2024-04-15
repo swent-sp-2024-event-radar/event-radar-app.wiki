@@ -11,8 +11,7 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [x] 5. View Map of Browse Events
 - [x] 6. View Map of Upcoming Events
 - [ ] 7. View QR Code
-- [ ] 8.1 Scan A QR Code (as host)
-- [ ] 8.2 Scan A QR Code (to add friend)
+- [ ] 8 Scan A QR Code (to add friend)
 - [x] 9. View More Information About an Event
 - [ ] 10. Buy Ticket/Sign Up For Event
 - [ ] 11. View Messages List
@@ -29,8 +28,9 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [ ] 19. Create a New Event
 - [ ] 20. View Dashboard for Specific Event
 - [ ] 21. Edit Event
+- [ ] 22. Scan A QR Code (as host)
 
 ### Miscellaneous
-- [ ] 22. Log out
-- [ ] 23. View Past Events
-- [ ] 24. Settings
+- [ ] 23. Log out
+- [ ] 24. View Past Events
+- [ ] 25. Settings
