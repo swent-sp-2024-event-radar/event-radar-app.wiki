@@ -12,7 +12,7 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [x] 5. View Map of Browse Event....................................Sprint 3.........................Sprint 4
 - [x] 6. View Map of Upcoming Events..............................Sprint 3.........................Sprint 4
 - [ ] 7. View QR Code.........................................................Sprint 4.........................Sprint 4
-- [ ] 8. Scan A QR Code.....................................................Sprint 4.........................Sprint 4
+- [ ] 8. Scan A QR Code.....................................................Sprint 4.........................Sprint 5
 - [x] 9. View More Information About an Event.................Sprint 3.........................Sprint 4
 - [ ] 10. Buy Ticket/Sign Up For Event...............................Sprint 4.........................Sprint 5
 - [ ] 11. View Messages List...............................................Sprint 5.........................Sprint 5
