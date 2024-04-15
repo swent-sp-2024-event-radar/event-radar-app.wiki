@@ -32,5 +32,5 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 
 ### Miscellaneous
 - [ ] 23. Log out
-- [ ] 24. View Past Events
+- [ ] 24. View Past Events Hosted
 - [ ] 25. Settings
