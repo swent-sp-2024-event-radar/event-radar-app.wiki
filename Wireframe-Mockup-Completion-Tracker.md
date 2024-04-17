@@ -24,7 +24,7 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 
 
 ### Epic 2: Event Host
-- [ ] 18. View Events You Are Hosting
+- [x] 18. View Events You Are Hosting
 - [ ] 19. Create a New Event
 - [ ] 20. View Dashboard for Specific Event
 - [ ] 21. Edit Event
