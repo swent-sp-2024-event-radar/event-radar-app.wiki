@@ -10,8 +10,8 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [x] 4. View Upcoming Events
 - [x] 5. View Map of Browse Events
 - [x] 6. View Map of Upcoming Events
-- [ ] 7. View QR Code
-- [ ] 8 Scan A QR Code (to add friend)
+- [x] 7. View QR Code
+- [x] 8 Scan A QR Code (to add friend)
 - [x] 9. View More Information About an Event
 - [ ] 10. Buy Ticket/Sign Up For Event
 - [ ] 11. View Messages List
