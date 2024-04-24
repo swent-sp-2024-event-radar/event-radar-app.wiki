@@ -31,6 +31,6 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [ ] 22. Scan A QR Code (as host)
 
 ### Miscellaneous
-- [ ] 23. Log out
+- [X] 23. Log out
 - [ ] 24. View Past Events Hosted
 - [ ] 25. Settings
