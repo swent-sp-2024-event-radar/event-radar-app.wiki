@@ -13,14 +13,14 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [x] 7. View QR Code
 - [x] 8. Scan A QR Code (to add friend)
 - [x] 9. View More Information About an Event
-- [ ] 10. Buy Ticket/Sign Up For Event
+- [X] 10. Buy Ticket/Sign Up For Event
 - [x] 11. View Messages List
 - [x] 12. Send Message in Private Chat
 - [ ] ~~13. Send Message in Group Chat~~
 - [ ] ~~14. View Participants List in Group Chat~~
 - [x] 15. View Friends List
 - [ ] 16. View Friend's Profile
-- [ ] 17. Edit Personal Profile
+- [X] 17. Edit Personal Profile
 
 
 ### Epic 2: Event Host
