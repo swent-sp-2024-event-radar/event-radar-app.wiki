@@ -19,7 +19,7 @@ Create Figma wireframes and mockups with transitions for each user flow to get a
 - [ ] ~~13. Send Message in Group Chat~~
 - [ ] ~~14. View Participants List in Group Chat~~
 - [x] 15. View Friends List
-- [ ] 16. View Friend's Profile
+- [X] 16. View Friend's Profile
 - [X] 17. Edit Personal Profile
 
 
